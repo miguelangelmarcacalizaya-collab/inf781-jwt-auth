@@ -1,0 +1,19 @@
+### 1) Registro
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{ "email": "ana@uatf.edu.bo", "password": "Segura123" }
+
+### 2) Login
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{ "email": "ana@uatf.edu.bo", "password": "Segura123" }
+
+### 3) Ruta protegida (reemplaza con tu accessToken)
+GET http://localhost:3000/auth/me
+Authorization: Bearer TU_ACCESS_TOKEN_AQUI
+
+### 4) Renovar tokens (reemplaza con tu refreshToken)
+POST http://localhost:3000/auth/refresh
+Authorization: Bearer TU_REFRESH_TOKEN_AQUI
